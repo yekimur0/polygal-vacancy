@@ -1,0 +1,101 @@
+.diler {
+  margin-bottom: 80px;
+}
+.diler__container {
+  display: -ms-grid;
+  display: grid;
+  -ms-grid-columns: 1fr 1fr;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+@media (max-width: 992px) {
+  .diler__container {
+    -ms-grid-columns: 1fr;
+    grid-template-columns: 1fr;
+  }
+}
+.diler .left {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+  -ms-flex-direction: column;
+  flex-direction: column;
+  max-width: 550px;
+}
+.diler__title {
+  margin-bottom: 24px;
+}
+.diler__desc {
+  font-family: var(--font-family);
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 130%;
+  color: var(--chernyy);
+  margin-bottom: 14px;
+}
+.diler a {
+  font-family: var(--font-family);
+  font-weight: 700;
+  font-size: clamp(24px, 3vw, 48px);
+  text-transform: uppercase;
+  color: var(--chernyy);
+  -webkit-transition: color 0.3s ease;
+  transition: color 0.3s ease;
+  -webkit-box-flex: 1;
+  -ms-flex: 1 1 auto;
+  flex: 1 1 auto;
+  margin-bottom: 40px;
+}
+@media (any-hover: hover) {
+  .diler a:hover {
+    color: var(--zelenyy);
+  }
+}
+.diler__btn {
+  background: var(--zelenyy);
+}
+.diler .right {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+  -ms-flex-direction: column;
+  flex-direction: column;
+  gap: 10px;
+}
+.diler__item {
+  border-radius: 8px;
+  padding: 20px 40px;
+  background: var(--seryy);
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  gap: 14px;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+}
+@media (max-width: 992px) {
+  .diler__item {
+    padding: 20px;
+  }
+}
+.diler__item .number {
+  font-family: var(--font-family);
+  font-weight: 400;
+  font-size: 80px;
+  line-height: 90%;
+  color: var(--siniy);
+}
+.diler__item p {
+  font-family: var(--font-family);
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 130%;
+  color: var(--chernyy);
+  margin: 0;
+  max-width: 390px;
+}
